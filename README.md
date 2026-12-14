@@ -20,3 +20,7 @@ Each label has the crest graphic, the tote number (Notion `ID` unique ID, zero-p
 ## Printing
 
 Landscape, Letter, scale 100%, headers and footers off. Cut on the dashed lines.
+
+## Running on the home server
+
+A Docker image is built on every push to `main` and published as `ghcr.io/dallin/storage-labels` (amd64 and arm64). `docker-compose.yml` runs it on port 8095: set `NOTION_TOKEN` in the stack's environment, and the cache lives in the `storage-labels-data` volume (`CACHE_DIR=/data`). Nothing secret is baked into the image.
