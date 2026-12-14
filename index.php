@@ -211,6 +211,7 @@ $e = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES);
 <head>
 <meta charset="utf-8">
 <title>Storage labels</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <style>
   :root {
     --label-w: 5in;
