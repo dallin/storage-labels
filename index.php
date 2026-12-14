@@ -19,7 +19,7 @@ if (is_file(__DIR__ . '/.env')) {
     }
 }
 $TOKEN       = $env['NOTION_TOKEN'] ?? getenv('NOTION_TOKEN') ?: '';
-$DATABASE_ID = $env['NOTION_DATABASE_ID'] ?? '3a129ac6-1684-8079-9893-cb490c9c455c';
+$DATABASE_ID = $env['NOTION_DATABASE_ID'] ?? getenv('NOTION_DATABASE_ID') ?: '3a129ac6-1684-8079-9893-cb490c9c455c';
 
 // Which Notion properties feed which part of the label (first one that has a value wins).
 $NUMBER_PROP  = 'ID';                      // big number, top right (Notion unique ID)
@@ -174,7 +174,8 @@ function loadTotes(string $token, string $dbId, string $numberProp, int $pad, ar
 
 // The page shows the last saved copy (cache.json) instantly, then asks
 // ?data=1 for fresh data from Notion in the background.
-$CACHE_FILE = __DIR__ . '/cache.json';
+// CACHE_DIR lets a container keep the cache on a mounted volume.
+$CACHE_FILE = rtrim(getenv('CACHE_DIR') ?: __DIR__, '/') . '/cache.json';
 $demo   = $TOKEN === '';
 $cached = is_file($CACHE_FILE) ? (json_decode(file_get_contents($CACHE_FILE), true) ?: []) : [];
 

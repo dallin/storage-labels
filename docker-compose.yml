@@ -1,0 +1,17 @@
+# Runs the label page on a home server (e.g. as a Portainer stack on Umbrel).
+# Put NOTION_TOKEN in the stack's environment variables; nothing secret lives in the image.
+services:
+  storage-labels:
+    image: ghcr.io/dallin/storage-labels:latest
+    container_name: storage-labels
+    restart: unless-stopped
+    ports:
+      - "8095:80"
+    environment:
+      NOTION_TOKEN: ${NOTION_TOKEN}
+      NOTION_DATABASE_ID: ${NOTION_DATABASE_ID:-3a129ac6-1684-8079-9893-cb490c9c455c}
+    volumes:
+      - storage-labels-data:/data
+
+volumes:
+  storage-labels-data:
