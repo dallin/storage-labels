@@ -1,0 +1,8 @@
+[
+ {"id": "sample-1", "number": "001", "title": "Holiday decorations", "contents": ["Ornaments", "String lights", "Wreath", "Table runner"], "url": "https://example.com/totes/1"},
+ {"id": "sample-2", "number": "002", "title": "Winter clothes", "contents": ["Coats", "Sweaters", "Boots", "Gloves and hats"], "url": "https://example.com/totes/2"},
+ {"id": "sample-3", "number": "003", "title": "Camping gear", "contents": ["Tent", "Sleeping bags", "Lantern", "Camp stove"], "url": "https://example.com/totes/3"},
+ {"id": "sample-4", "number": "004", "title": "Craft supplies", "contents": ["Yarn", "Paint and brushes", "Glue gun", "Fabric scraps"], "url": "https://example.com/totes/4"},
+ {"id": "sample-5", "number": "005", "title": "Keepsakes", "contents": ["Photo albums", "Old letters", "Coin collection", "Trophies", "Yearbooks", "Baseball cards", "Model rockets", "Building blocks"], "url": "https://example.com/totes/5"},
+ {"id": "sample-6", "number": "006", "title": "Kitchen overflow", "contents": ["Slow cooker", "Extra plates", "Baking pans"], "url": "https://example.com/totes/6"}
+]
