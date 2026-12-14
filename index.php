@@ -4,8 +4,8 @@
  * Pulls totes from the "Storage Inventory" Notion database and lays them out
  * as 5" x 3" labels, 4 per landscape letter sheet, for 3x5 clear sleeves.
  *
- * Setup: put NOTION_TOKEN and NOTION_DATABASE_ID in .env next to this file.
- * Put your label graphic next to this file as graphic.png (or .jpg / .svg).
+ * Setup: put NOTION_TOKEN (and optionally NOTION_DATABASE_ID) in .env next to this file.
+ * Put Maren's graphic next to this file as graphic.png (or .jpg / .svg).
  * Run: `herd link storage-labels` in this folder, or `php -S localhost:8080`.
  */
 
@@ -19,7 +19,7 @@ if (is_file(__DIR__ . '/.env')) {
     }
 }
 $TOKEN       = $env['NOTION_TOKEN'] ?? getenv('NOTION_TOKEN') ?: '';
-$DATABASE_ID = $env['NOTION_DATABASE_ID'] ?? getenv('NOTION_DATABASE_ID') ?: '';
+$DATABASE_ID = $env['NOTION_DATABASE_ID'] ?? '3a129ac6-1684-8079-9893-cb490c9c455c';
 
 // Which Notion properties feed which part of the label (first one that has a value wins).
 $NUMBER_PROP  = 'ID';                      // big number, top right (Notion unique ID)

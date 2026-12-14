@@ -1,13 +1,13 @@
 # Storage labels
 
-Prints 5" x 3" labels (for 3x5 clear sleeves), 4 per landscape letter sheet, from a Notion database of storage totes.
+Prints 5" x 3" labels (for 3x5 clear sleeves), 4 per landscape letter sheet, from the Hitchcock family "Storage Inventory" Notion database.
 
-Each label has your graphic, the tote number (Notion `ID` unique ID, zero-padded to 3), a QR code to the tote's Notion page, a one-line title (the database's title column), and the contents list (the tote page's body, one line per bullet).
+Each label has the crest graphic, the tote number (Notion `ID` unique ID, zero-padded to 3), a QR code to the tote's Notion page, a one-line title (the database's title column), and the contents list (the tote page's body, one line per bullet).
 
 ## Setup
 
-1. Copy `.env.example` to `.env` and paste the Notion integration secret as `NOTION_TOKEN` and the database ID as `NOTION_DATABASE_ID`.
-2. In Notion, share the database with that integration (⋯ → Connections).
+1. Copy `.env.example` to `.env` and paste the Notion integration secret as `NOTION_TOKEN`.
+2. In Notion, share the Storage Inventory database with that integration (⋯ → Connections).
 3. Put the label graphic in this folder as `graphic.png`.
 4. `herd link storage-labels` and open http://storage-labels.test (or `php -S localhost:8080`).
 
